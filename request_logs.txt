@@ -1,0 +1,16 @@
+[2025-11-01T06:12:50.165Z] Client IP: ::1 | Request Type: GET | URL: /?ide_webview_request_time=1761977569941
+[2025-11-01T06:12:50.691Z] Client IP: ::1 | Request Type: GET | URL: /@vite/client
+[2025-11-01T06:13:08.012Z] Client IP: ::1 | Request Type: POST | URL: /submit
+[2025-11-01T06:14:04.445Z] Client IP: ::1 | Request Type: GET | URL: /
+[2025-11-01T06:14:04.625Z] Client IP: ::1 | Request Type: GET | URL: /favicon.ico
+[2025-11-01T06:14:09.176Z] Client IP: ::1 | Request Type: POST | URL: /submit
+[2025-11-01T06:21:07.198Z] Client IP: ::1 | Request Type: GET | URL: /?ide_webview_request_time=1761978067181
+[2025-11-01T06:21:08.859Z] Client IP: ::1 | Request Type: GET | URL: /@vite/client
+[2025-11-01T06:21:33.427Z] Client IP: ::1 | Request Type: GET | URL: /?ide_webview_request_time=1761978093418
+[2025-11-01T06:21:33.492Z] Client IP: ::1 | Request Type: GET | URL: /@vite/client
+[2025-11-01T06:21:37.643Z] Client IP: ::1 | Request Type: GET | URL: /
+[2025-11-01T06:21:51.533Z] Client IP: ::1 | Request Type: POST | URL: /submit
+[2025-11-01T06:22:02.443Z] Client IP: ::1 | Request Type: POST | URL: /submit
+[2025-11-01T06:22:03.935Z] Client IP: ::1 | Request Type: POST | URL: /submit
+[2025-11-01T06:22:08.311Z] Client IP: ::1 | Request Type: GET | URL: /submit
+[2025-11-01T06:22:12.406Z] Client IP: ::1 | Request Type: PUT | URL: /submit

@@ -1,0 +1,4 @@
+[2025-11-01T12:14:42.636762] Client IP: 127.0.0.1 | Request Type: GET | URL: /submit
+[2025-11-01T12:15:08.164218] Client IP: 127.0.0.1 | Request Type: POST | URL: /submit
+[2025-11-01T12:15:33.141800] Client IP: 127.0.0.1 | Request Type: PUT | URL: /submit
+[2025-11-01T12:15:36.976066] Client IP: 127.0.0.1 | Request Type: DELETE | URL: /submit
